@@ -1,0 +1,21 @@
+/* MAIN APP CONTAINER */
+.app-container {
+  max-width: 720px;
+  margin: 40px auto;
+  padding: 30px;
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.08);
+}
+
+/* HEADER */
+.app-container h1 {
+  text-align: center;
+  margin-bottom: 30px;
+  color: #111827;
+}
+
+/* SECTION SPACING */
+section {
+  margin-bottom: 25px;
+}
